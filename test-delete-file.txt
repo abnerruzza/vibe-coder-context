@@ -1,0 +1,2 @@
+Este é um arquivo de teste que será deletado para verificar a funcionalidade de deleção.
+Conteúdo de teste para validar a implementação.

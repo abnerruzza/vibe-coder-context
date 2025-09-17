@@ -1,0 +1,23 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '../styles/main.css';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="pt-BR" class="bg-zinc-900 text-zinc-100">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Vibe Coder</title>
+    <ClientRouter />
+  </head>
+  <body class="h-full min-h-screen">
+    <Header />
+    <main class="p-4 font-sans">
+      <slot />
+    </main>
+  </body>
+</html>
